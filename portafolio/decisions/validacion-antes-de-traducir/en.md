@@ -1,9 +1,10 @@
 ---
+id: rTcnqHwEFMs4qho9zedN
 title: Validate the gloss before translating it
 excerpt: Why a network prediction does not go straight to the text: threshold, stability and templates.
 status: draft
 order: 1
-tags: [decision, quality]
+tags: [decisión, calidad]
 ---
 
 ## Context

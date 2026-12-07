@@ -1,9 +1,10 @@
 ---
+id: eYjvUmGHlHpjKFLhyjfu
 title: From video to a Spanish sentence
 excerpt: How a camera frame becomes text: detection, normalization, time window, recognition engine, validator and translator.
 status: draft
 order: 1
-tags: [architecture, vision, python]
+tags: [arquitectura, visión, python]
 ---
 
 ## Overview

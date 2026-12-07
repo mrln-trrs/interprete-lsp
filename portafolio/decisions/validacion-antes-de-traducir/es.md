@@ -1,4 +1,5 @@
 ---
+id: rTcnqHwEFMs4qho9zedN
 title: Validar la glosa antes de traducirla
 excerpt: Por qué una predicción de la red no pasa directo al texto: umbral, estabilidad y plantillas.
 status: draft

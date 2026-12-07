@@ -1,4 +1,5 @@
 ---
+id: cUZkuZByuckkh5zqHqBF
 title: Peruvian Sign Language (LSP) Interpreter with AI
 excerpt: Academic prototype that turns camera signs into glosses and Spanish text: hand detection, an LSTM/GRU network, stability rules and templates. It does not have a model trained on real signs yet.
 status: published

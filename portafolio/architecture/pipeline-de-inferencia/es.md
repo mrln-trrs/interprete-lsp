@@ -1,4 +1,5 @@
 ---
+id: eYjvUmGHlHpjKFLhyjfu
 title: Del video a la oración en español
 excerpt: Cómo viaja un cuadro de cámara hasta convertirse en texto: detección, normalización, ventana temporal, motor de reconocimiento, validador y traductor.
 status: draft

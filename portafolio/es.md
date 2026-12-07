@@ -1,4 +1,5 @@
 ---
+id: cUZkuZByuckkh5zqHqBF
 title: Intérprete de Lengua de Señas Peruana (LSP) con IA
 excerpt: Prototipo académico que convierte señas de la cámara en glosas y en español: detección de manos, red LSTM/GRU, reglas de estabilidad y plantillas. Aún no tiene un modelo entrenado con señas reales.
 status: published
